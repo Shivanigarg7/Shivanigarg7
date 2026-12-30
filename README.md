@@ -114,6 +114,12 @@ Salesforce credentials can be checked on my [Trailhead profile](https://www.sale
 
 **Dallas, August 2024. MS in Information Technology and Management, UT Dallas (GPA 3.7, May 2026).** I left a lead role to learn how products are designed, not only delivered.
 
+<p align="center">
+<img src="ssc-spring-2025.jpg" alt="Salesforce Student Chapter Spring 2025 event at UT Dallas" width="49%"/>
+<img src="resilient-privacy-team.jpg" alt="Resilient Privacy and UT Dallas DCP intern team, Spring 2026" width="49%"/>
+</p>
+<p align="center"><sub>Left: Salesforce Student Chapter Spring 2025 event, which I hosted as president. Right: Resilient Privacy intern team, Spring 2026.</sub></p>
+
 <details>
 <summary><b>Read the full chapter</b></summary>
 
@@ -129,6 +135,8 @@ Salesforce credentials can be checked on my [Trailhead profile](https://www.sale
 ![NPSP](https://img.shields.io/badge/NPSP-FF8FAB?style=flat-square) ![Power Automate](https://img.shields.io/badge/Power%20Automate-0066FF?style=flat-square)<br/>![Nonprofit](https://img.shields.io/badge/Nonprofit-EC4899?style=flat-square)
 
 **DFW\*ATW, Salesforce Consultant (Volunteer), 2025 to now.** Took a Salesforce org nobody used and turned it into the home for donors, sponsors and grants.
+
+<p align="center"><img src="dfwatw-greatminds.jpg" alt="DFW*ATW GREATMINDS Committee, with Shivani as a volunteer" width="80%"/></p>
 
 <details>
 <summary><b>Read the full chapter</b></summary>
