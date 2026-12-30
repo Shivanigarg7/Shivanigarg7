@@ -24,6 +24,9 @@
 - **Certified:** 6 Salesforce certifications, plus Tricentis Tosca, Tricentis qTest and Copado Robotic Testing ([see all](#certifications))
 - **Now:** MS from UT Dallas (May 2026), volunteering as a Salesforce consultant for DFW\*ATW
 
+## How I work
+<p align="center"><img src="howiwork.svg" alt="How I work: discover first, write it testable, trust the data, design for adoption" width="100%"/></p>
+
 *Each chapter opens with one line. Click "Read the full chapter" for the full story.*
 
 ---
@@ -149,7 +152,8 @@ Salesforce credentials can be checked on my [Trailhead profile](https://www.sale
 </details>
 
 ## 🎯 What's next
-I'm looking for **Salesforce Business Analyst and Product Owner** roles where I can own the "what" and the "why".
+<p align="center"><img src="looking.svg" alt="Looking for Salesforce Business Analyst, Product Owner and CRM Product Manager roles. Dallas, Texas, open to relocate anywhere in the US. Available to start now." width="100%"/></p>
+
 If your CRM has to earn its users' trust, let's talk.
 
 ---
@@ -164,17 +168,17 @@ If your CRM has to earn its users' trust, let's talk.
 | UT Dallas class projects | Python, SQL, data warehousing, RPA, UX and more |
 
 ## Toolbox
-| Area | Tools |
-|---|---|
-| ![Business analysis](https://img.shields.io/badge/Business%20analysis-00A1E0?style=flat-square) | Discovery workshops, BRD and FRD, user stories, process mapping, gap analysis, UAT |
-| ![Product](https://img.shields.io/badge/Product-FFB75D?style=flat-square) | Roadmaps, backlog ownership, MVP definition, success metrics, release planning |
-| ![Salesforce](https://img.shields.io/badge/Salesforce-2ED3B7?style=flat-square) | Sales Cloud, Service Cloud, Experience Cloud, Marketing Cloud, NPSP, Flows, Agentforce, CPQ |
-| ![Data and integration](https://img.shields.io/badge/Data%20and%20integration-9B8CFF?style=flat-square) | SQL, SOQL, REST APIs, Postman, Data Loader, Power BI, Tableau |
-| ![Quality and automation](https://img.shields.io/badge/Quality%20and%20automation-FF8FAB?style=flat-square) | Tosca, Playwright, Selenium, Copado Robotic Testing, JMeter, Power Automate, UiPath |
-| ![Delivery](https://img.shields.io/badge/Delivery-64748B?style=flat-square) | Agile, Scrum, SAFe, JIRA, Confluence, Azure DevOps |
+<p align="center"><img src="toolbox.svg" alt="Toolbox: business analysis, product, Salesforce, data and integration, quality and automation, delivery" width="100%"/></p>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,mysql,postman,azure,github,figma&theme=dark" />
+</p>
+
+## Let's connect
+<p align="center">
+<a href="https://www.linkedin.com/in/shivaniqa/"><img src="https://img.shields.io/badge/Connect%20on-LinkedIn-0A66C2?style=for-the-badge&labelColor=0A1630&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
+<a href="https://www.salesforce.com/trailblazer/sgarg98"><img src="https://img.shields.io/badge/See%20my-Trailhead-00A1E0?style=for-the-badge&labelColor=0A1630&logo=salesforce&logoColor=white" alt="See my Trailhead"/></a>
+<a href="https://github.com/Shivanigarg7?tab=repositories"><img src="https://img.shields.io/badge/Browse-Repositories-9B8CFF?style=for-the-badge&labelColor=0A1630&logo=github&logoColor=white" alt="Browse repositories"/></a>
 </p>
 
 <p align="center"><sub>Turning business needs into systems people actually use.</sub></p>

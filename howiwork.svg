@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200">
+<rect x="8" y="8" width="284" height="184" rx="18" fill="#0A1630" stroke="#38C6F4" stroke-width="2"/>
+<circle cx="52" cy="50" r="22" fill="#38C6F4" opacity="0.18"/><circle cx="52" cy="50" r="22" fill="none" stroke="#38C6F4" stroke-width="2"/><text x="52" y="57" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#38C6F4">01</text>
+<text x="32" y="98" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#38C6F4">Discover first</text>
+<text x="32" y="130" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14.5" fill="#C9D6EA">I ask why before how, and talk</text>
+<text x="32" y="151" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14.5" fill="#C9D6EA">to the people who will use it.</text>
+<rect x="306" y="8" width="284" height="184" rx="18" fill="#0A1630" stroke="#2ED3B7" stroke-width="2"/>
+<circle cx="350" cy="50" r="22" fill="#2ED3B7" opacity="0.18"/><circle cx="350" cy="50" r="22" fill="none" stroke="#2ED3B7" stroke-width="2"/><text x="350" y="57" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#2ED3B7">02</text>
+<text x="330" y="98" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#2ED3B7">Write it testable</text>
+<text x="330" y="130" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14.5" fill="#C9D6EA">A requirement nobody can test</text>
+<text x="330" y="151" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14.5" fill="#C9D6EA">is one nobody understands.</text>
+<rect x="604" y="8" width="284" height="184" rx="18" fill="#0A1630" stroke="#9B8CFF" stroke-width="2"/>
+<circle cx="648" cy="50" r="22" fill="#9B8CFF" opacity="0.18"/><circle cx="648" cy="50" r="22" fill="none" stroke="#9B8CFF" stroke-width="2"/><text x="648" y="57" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#9B8CFF">03</text>
+<text x="628" y="98" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#9B8CFF">Trust the data</text>
+<text x="628" y="130" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14.5" fill="#C9D6EA">Clean, mapped data before any</text>
+<text x="628" y="151" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14.5" fill="#C9D6EA">dashboard or go live.</text>
+<rect x="902" y="8" width="284" height="184" rx="18" fill="#0A1630" stroke="#FFB75D" stroke-width="2"/>
+<circle cx="946" cy="50" r="22" fill="#FFB75D" opacity="0.18"/><circle cx="946" cy="50" r="22" fill="none" stroke="#FFB75D" stroke-width="2"/><text x="946" y="57" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#FFB75D">04</text>
+<text x="926" y="98" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#FFB75D">Design for adoption</text>
+<text x="926" y="130" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14.5" fill="#C9D6EA">Training and handover are part</text>
+<text x="926" y="151" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14.5" fill="#C9D6EA">of the build, not after it.</text>
+</svg>

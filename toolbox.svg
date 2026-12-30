@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500">
+<rect x="16" y="8" width="373" height="230" rx="18" fill="#0A1630" stroke="#38C6F4" stroke-width="2"/>
+<rect x="16" y="8" width="373" height="8" rx="4" fill="#38C6F4"/>
+<text x="40" y="52" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="800" fill="#38C6F4" letter-spacing="2">BUSINESS ANALYSIS</text>
+<circle cx="46" cy="82" r="4" fill="#38C6F4"/><text x="60" y="87" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#E6EEF9">Discovery workshops</text>
+<circle cx="46" cy="107" r="4" fill="#38C6F4"/><text x="60" y="112" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#E6EEF9">BRD and FRD</text>
+<circle cx="46" cy="132" r="4" fill="#38C6F4"/><text x="60" y="137" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#E6EEF9">User stories</text>
+<circle cx="46" cy="157" r="4" fill="#38C6F4"/><text x="60" y="162" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#E6EEF9">Process mapping</text>
+<circle cx="46" cy="182" r="4" fill="#38C6F4"/><text x="60" y="187" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#E6EEF9">Gap analysis</text>
+<circle cx="46" cy="207" r="4" fill="#38C6F4"/><text x="60" y="212" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#E6EEF9">UAT</text>
+<rect x="413" y="8" width="373" height="230" rx="18" fill="#0A1630" stroke="#FFB75D" stroke-width="2"/>
+<rect x="413" y="8" width="373" height="8" rx="4" fill="#FFB75D"/>
+<text x="437" y="52" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="800" fill="#FFB75D" letter-spacing="2">PRODUCT</text>
+<circle cx="443" cy="82" r="4" fill="#FFB75D"/><text x="457" y="87" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#E6EEF9">Roadmaps</text>
+<circle cx="443" cy="107" r="4" fill="#FFB75D"/><text x="457" y="112" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#E6EEF9">Backlog ownership</text>
+<circle cx="443" cy="132" r="4" fill="#FFB75D"/><text x="457" y="137" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#E6EEF9">MVP definition</text>
+<circle cx="443" cy="157" r="4" fill="#FFB75D"/><text x="457" y="162" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#E6EEF9">Success metrics</text>
+<circle cx="443" cy="182" r="4" fill="#FFB75D"/><text x="457" y="187" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#E6EEF9">Release planning</text>
+<rect x="811" y="8" width="373" height="230" rx="18" fill="#0A1630" stroke="#2ED3B7" stroke-width="2"/>
+<rect x="811" y="8" width="373" height="8" rx="4" fill="#2ED3B7"/>
+<text x="835" y="52" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="800" fill="#2ED3B7" letter-spacing="2">SALESFORCE</text>
+<circle cx="841" cy="82" r="4" fill="#2ED3B7"/><text x="855" y="87" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#E6EEF9">Sales Cloud</text>
+<circle cx="841" cy="107" r="4" fill="#2ED3B7"/><text x="855" y="112" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#E6EEF9">Service Cloud</text>
+<circle cx="841" cy="132" r="4" fill="#2ED3B7"/><text x="855" y="137" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#E6EEF9">Experience Cloud</text>
+<circle cx="841" cy="157" r="4" fill="#2ED3B7"/><text x="855" y="162" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#E6EEF9">Marketing Cloud</text>
+<circle cx="841" cy="182" r="4" fill="#2ED3B7"/><text x="855" y="187" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#E6EEF9">NPSP · Flows</text>
+<circle cx="841" cy="207" r="4" fill="#2ED3B7"/><text x="855" y="212" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#E6EEF9">Agentforce · CPQ</text>
+<rect x="16" y="262" width="373" height="230" rx="18" fill="#0A1630" stroke="#9B8CFF" stroke-width="2"/>
+<rect x="16" y="262" width="373" height="8" rx="4" fill="#9B8CFF"/>
+<text x="40" y="306" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="800" fill="#9B8CFF" letter-spacing="2">DATA AND INTEGRATION</text>
+<circle cx="46" cy="336" r="4" fill="#9B8CFF"/><text x="60" y="341" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#E6EEF9">SQL · SOQL</text>
+<circle cx="46" cy="361" r="4" fill="#9B8CFF"/><text x="60" y="366" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#E6EEF9">REST APIs</text>
+<circle cx="46" cy="386" r="4" fill="#9B8CFF"/><text x="60" y="391" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#E6EEF9">Postman</text>
+<circle cx="46" cy="411" r="4" fill="#9B8CFF"/><text x="60" y="416" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#E6EEF9">Data Loader</text>
+<circle cx="46" cy="436" r="4" fill="#9B8CFF"/><text x="60" y="441" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#E6EEF9">Power BI · Tableau</text>
+<rect x="413" y="262" width="373" height="230" rx="18" fill="#0A1630" stroke="#FF8FAB" stroke-width="2"/>
+<rect x="413" y="262" width="373" height="8" rx="4" fill="#FF8FAB"/>
+<text x="437" y="306" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="800" fill="#FF8FAB" letter-spacing="2">QUALITY AND AUTOMATION</text>
+<circle cx="443" cy="336" r="4" fill="#FF8FAB"/><text x="457" y="341" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#E6EEF9">Tosca · qTest</text>
+<circle cx="443" cy="361" r="4" fill="#FF8FAB"/><text x="457" y="366" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#E6EEF9">Playwright · Selenium</text>
+<circle cx="443" cy="386" r="4" fill="#FF8FAB"/><text x="457" y="391" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#E6EEF9">Copado Robotic Testing</text>
+<circle cx="443" cy="411" r="4" fill="#FF8FAB"/><text x="457" y="416" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#E6EEF9">JMeter</text>
+<circle cx="443" cy="436" r="4" fill="#FF8FAB"/><text x="457" y="441" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#E6EEF9">Power Automate · UiPath</text>
+<rect x="811" y="262" width="373" height="230" rx="18" fill="#0A1630" stroke="#4ADE80" stroke-width="2"/>
+<rect x="811" y="262" width="373" height="8" rx="4" fill="#4ADE80"/>
+<text x="835" y="306" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="800" fill="#4ADE80" letter-spacing="2">DELIVERY</text>
+<circle cx="841" cy="336" r="4" fill="#4ADE80"/><text x="855" y="341" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#E6EEF9">Agile · Scrum · SAFe</text>
+<circle cx="841" cy="361" r="4" fill="#4ADE80"/><text x="855" y="366" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#E6EEF9">JIRA · Confluence</text>
+<circle cx="841" cy="386" r="4" fill="#4ADE80"/><text x="855" y="391" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#E6EEF9">Azure DevOps</text>
+</svg>

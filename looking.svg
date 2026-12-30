@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#0A1630"/><stop offset="1" stop-color="#14305E"/></linearGradient></defs>
+<rect width="1200" height="230" rx="20" fill="url(#g)"/>
+<text x="44" y="52" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#8FA6C8" letter-spacing="5">WHAT I'M LOOKING FOR</text>
+<rect x="44" y="74" width="319" height="46" rx="23" fill="none" stroke="#38C6F4" stroke-width="2.5"/><text x="204" y="104" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#38C6F4">Salesforce Business Analyst</text>
+<rect x="379" y="74" width="177" height="46" rx="23" fill="none" stroke="#FFB75D" stroke-width="2.5"/><text x="468" y="104" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#FFB75D">Product Owner</text>
+<rect x="572" y="74" width="238" height="46" rx="23" fill="none" stroke="#9B8CFF" stroke-width="2.5"/><text x="691" y="104" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#9B8CFF">CRM Product Manager</text>
+<circle cx="51" cy="168" r="7" fill="#38C6F4"/><text x="68" y="174" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" fill="#E6EEF9">Dallas, Texas · open to relocate anywhere in the US</text>
+<circle cx="561.5999999999999" cy="168" r="7" fill="#4ADE80"/><text x="578.5999999999999" y="174" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" fill="#E6EEF9">Available to start now</text>
+<circle cx="822.8" cy="168" r="7" fill="#FFB75D"/><text x="839.8" y="174" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" fill="#E6EEF9">Happy to jump on a quick call</text>
+</svg>
