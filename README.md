@@ -110,15 +110,14 @@ Salesforce credentials can be checked on my [Trailhead profile](https://www.sale
 ## ✈️ Chapter 6: The leap
 ![Higher education](https://img.shields.io/badge/Higher%20education-3B82F6?style=flat-square) ![Security](https://img.shields.io/badge/Security-EF4444?style=flat-square)
 
-<img src="utd-graduation.jpg" alt="Shivani at her UT Dallas graduation" width="200" align="right"/>
-
 **Dallas, August 2024. MS in Information Technology and Management, UT Dallas (GPA 3.7, May 2026).** I left a lead role to learn how products are designed, not only delivered.
 
 <p align="center">
-<img src="ssc-spring-2025.jpg" alt="Salesforce Student Chapter Spring 2025 event at UT Dallas" width="49%"/>
-<img src="resilient-privacy-team.jpg" alt="Resilient Privacy and UT Dallas DCP intern team, Spring 2026" width="49%"/>
+<img src="utd-graduation.jpg" alt="Shivani at her UT Dallas graduation" height="190"/>
+<img src="ssc-spring-2025.jpg" alt="Salesforce Student Chapter Spring 2025 event at UT Dallas" height="190"/>
+<img src="resilient-privacy-team.jpg" alt="Resilient Privacy and UT Dallas DCP intern team, Spring 2026" height="190"/>
 </p>
-<p align="center"><sub>Left: Salesforce Student Chapter Spring 2025 event, which I hosted as president. Right: Resilient Privacy intern team, Spring 2026.</sub></p>
+<p align="center"><sub>Graduation day at UT Dallas · Salesforce Student Chapter Spring 2025 event, which I hosted as president · Resilient Privacy intern team, Spring 2026</sub></p>
 
 <details>
 <summary><b>Read the full chapter</b></summary>
