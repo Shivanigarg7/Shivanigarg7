@@ -1,0 +1,133 @@
+![Shivani Garg, Salesforce Business Analyst and Product Owner](banner.svg)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Shivani%20Garg-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivaniqa/)
+[![Trailhead](https://img.shields.io/badge/Trailhead-sgarg98-00A1E0?logo=salesforce&logoColor=white)](https://www.salesforce.com/trailblazer/sgarg98)
+![Salesforce Certified x6](https://img.shields.io/badge/Salesforce%20Certified-6%20certifications-00A1E0?logo=salesforce&logoColor=white)
+![UT Dallas MS ITM 2026](https://img.shields.io/badge/UT%20Dallas-MS%20ITM%202026-E87500)
+![Open to Salesforce BA and PO roles](https://img.shields.io/badge/Open%20to-Salesforce%20BA%20%26%20Product%20Owner%20roles-2EA44F)
+
+> Most CRM projects fail long before go live, in the gap between what the business means and what gets built.
+> I have spent seven years closing that gap.
+
+![Career timeline](timeline.svg)
+
+### At a glance
+- **7 years** across Salesforce Sales Cloud, Service Cloud, Experience Cloud, Marketing Cloud and NPSP
+- **Clients:** Marriott, Humana, Adtalem Global Education, Enrollment Rx, Texas Department of Transportation
+- **Domains:** hospitality, healthcare, higher education, financial services, public sector, nonprofit
+- **Now:** MS from UT Dallas (May 2026), volunteering as a Salesforce consultant for DFW\*ATW
+
+*Each chapter below opens with one line. Click a chapter to read the full story.*
+
+---
+
+## Chapter 1: Roots
+**B.Tech in Computer Science, Global Institute of Technology, Jaipur (2018).** An engineer who liked asking "why" more than "how".
+
+## Chapter 2: Learning how work really flows
+**Santech Technosoft (2018 to 2019) and NAV Fund Services (2019 to 2020).** Where I learned that a requirement nobody can test is a requirement nobody understands.
+
+<details>
+<summary>Read the full chapter</summary>
+
+- **Santech Technosoft, Jaipur:** requirements analysis, documentation and issue tracking; streamlined team workflows to save about 50 hours a week.
+- **NAV Fund Services, Jaipur:** fund administration workflows in financial services; defined data validation rules with developers so reports stayed accurate.
+
+</details>
+
+## Chapter 3: Falling for the Salesforce ecosystem
+**Xebia (2020 to 2021).** Moved fully into Salesforce on an education CRM used for university admissions.
+
+<details>
+<summary>Read the full chapter</summary>
+
+- **Client: Enrollment Rx**, the Salesforce based education CRM that runs admissions for universities such as Rutgers.
+- Worked across its Reader Rx, Event and Form Builder products, from requirements to UAT.
+- Studied five sprints of defects, found about 40 percent were preventable, and introduced a **Developer Quality Gate** that cut defects 35 percent and sped up delivery 20 percent.
+
+</details>
+
+## Chapter 4: Enterprise scale
+**Accenture, Senior Business Analyst (2021 to 2023).** Healthcare, financial services and public sector work for large US clients.
+
+<details>
+<summary>Read the full chapter</summary>
+
+- **Client: Humana** (Salesforce Experience Cloud, Service Cloud, Marketing Cloud): shaped the member and other user portal views on Experience Cloud, connected to Humana.com through a ForgeRock sign in layer, with permission sets for each user group.
+- **Financial services** (Financial Services Cloud, nCino): requirements and validation for banking workflows.
+- **Client: Texas Department of Transportation (TxDOT):** test case execution on a public sector system.
+- Ran stakeholder interviews, workshops and JAD sessions, and wrote BRDs, user stories and process flows for about 120 sales and service users.
+- Drove process improvements that cut manual effort by 50 percent.
+
+</details>
+
+## Chapter 5: Leading the work
+**NTT DATA, Digital Engineering Lead (2023 to 2024).** Led discovery and delivery for hospitality and higher education CRMs.
+
+<details>
+<summary>Read the full chapter</summary>
+
+- **Client: Marriott** (Salesforce Sales Cloud, Marketing Cloud): Sales Cloud enhancements for corporate events and group bookings that brought **lead response time from 48 hours to under 24**, then a greenfield **Sales Cloud to Marketing Cloud integration** so that segment could finally run campaigns.
+- **Client: Adtalem Global Education** (Salesforce for higher education): requirements, data mapping and validation for a university CRM data migration into Salesforce.
+- Product liaison between business and delivery; discovery sessions that turned CRM pain points into prioritized stories and **reduced production defects by 25 percent**.
+
+</details>
+
+## Chapter 6: The leap
+**Dallas, August 2024. MS in Information Technology and Management, UT Dallas (GPA 3.7, May 2026).** I left a lead role to learn how products are designed, not only delivered.
+
+<details>
+<summary>Read the full chapter</summary>
+
+- **President, Salesforce Student Chapter** (2025 to May 2026): led UT Dallas's student club for people learning and building careers in Salesforce.
+- **Growth Officer, Project Management Club** (2025).
+- **Platform Engineer Intern, Resilient Privacy** (Jan to May 2026, UT Dallas Digital Consulting Project): shaped product requirements, security testing, API validation and UAT for an IT operations and security platform, helping improve remediation speed by 29 percent.
+- **Teaching Assistant, UT Dallas** (2025 to 2026): supported four marketing courses and 100+ students a term.
+- **Coursework:** Python, SQL, data warehousing, advanced databases with AI, robotic process automation, CRM with Salesforce, systems analysis and project management, UX design, product development, healthcare systems. See the class projects below.
+
+</details>
+
+## Chapter 7: Giving a nonprofit its CRM back
+**DFW\*ATW, Salesforce Consultant (Volunteer), 2025 to now.** Took a Salesforce org nobody used and turned it into the home for donors, sponsors and grants.
+
+<details>
+<summary>Read the full chapter</summary>
+
+- Rebuilt the org on NPSP and moved 1,000+ donor records from scattered sources into individual, corporate and family households.
+- Set up donations, pledges, grants, Campaigns and GAU Allocations for funder reporting, then trained staff with no Salesforce background.
+- Built the Microsoft 365 new member onboarding automation in Power Automate: form, approval, license, groups and summary email, end to end.
+- Part of iLEADinSTEM, named D CEO's Nonprofit Team of the Year 2026.
+- Also volunteered with CRM CoE Alliance (2025 to 2026), moving contact and program data into Attio CRM.
+
+</details>
+
+## What's next
+I'm looking for **Salesforce Business Analyst and Product Owner** roles where I can own the "what" and the "why".
+If your CRM has to earn its users' trust, let's talk.
+
+---
+
+## Featured work
+| Project | What it shows |
+|---|---|
+| Prompt Fuzzing Framework | Team built LLM safety tester; I built the triage UI and docs |
+| Nonprofit Salesforce Rebuild | NPSP data model, migration plan, training kit |
+| M365 Onboarding Automation | Power Automate flow design, approvals, error handling |
+| Loyalty Lifecycle Signals | Product discovery to MVP, user stories, success metrics |
+| UT Dallas class projects | Python, SQL, data warehousing, RPA, UX and more |
+
+## Toolbox
+| Area | Tools |
+|---|---|
+| Business analysis | Discovery workshops, BRD and FRD, user stories, process mapping, gap analysis, UAT |
+| Product | Roadmaps, backlog ownership, MVP definition, success metrics, release planning |
+| Salesforce | Sales Cloud, Service Cloud, Experience Cloud, Marketing Cloud, NPSP, Flows, Agentforce, CPQ |
+| Data and integration | SQL, SOQL, REST APIs, Postman, Data Loader, Power BI, Tableau |
+| Quality and automation | Tosca, Playwright, Selenium, Copado Robotic Testing, JMeter, Power Automate, UiPath |
+| Delivery | Agile, Scrum, SAFe, JIRA, Confluence, Azure DevOps |
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,mysql,postman,azure,github,figma&theme=light" />
+</p>
+
+<sub>Turning business needs into systems people actually use.</sub>
