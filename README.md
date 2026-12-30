@@ -1,12 +1,12 @@
 <p align="center"><img src="banner.svg" alt="Hi, I'm Shivani Garg, Salesforce Business Analyst and Product Owner" width="100%"/></p>
 
 <p align="center">
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Shivani%20Garg-0A66C2?style=for-the-badge&labelColor=0A1630&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivaniqa/)
-[![Trailhead](https://img.shields.io/badge/Trailhead-sgarg98-00A1E0?style=for-the-badge&labelColor=0A1630&logo=salesforce&logoColor=white)](https://www.salesforce.com/trailblazer/sgarg98)
-[![Salesforce Certified](https://img.shields.io/badge/Salesforce%20Certified-6x-00A1E0?style=for-the-badge&labelColor=0A1630&logo=salesforce&logoColor=white)](#certifications)
-[![Testing Certified](https://img.shields.io/badge/Testing%20Certified-Tosca%20%C2%B7%20qTest%20%C2%B7%20Copado-9B8CFF?style=for-the-badge&labelColor=0A1630)](#certifications)
-![UT Dallas](https://img.shields.io/badge/UT%20Dallas-MS%20ITM%202026-E87500?style=for-the-badge&labelColor=0A1630)
-![Dallas](https://img.shields.io/badge/Dallas%2C%20TX-Open%20to%20Salesforce%20BA%20and%20PO%20roles-2ED3B7?style=for-the-badge&labelColor=0A1630)
+<a href="https://www.linkedin.com/in/shivaniqa/"><img src="https://img.shields.io/badge/LinkedIn-Shivani%20Garg-0A66C2?style=for-the-badge&labelColor=0A1630&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.salesforce.com/trailblazer/sgarg98"><img src="https://img.shields.io/badge/Trailhead-sgarg98-00A1E0?style=for-the-badge&labelColor=0A1630&logo=salesforce&logoColor=white" alt="Trailhead"/></a>
+<a href="#certifications"><img src="https://img.shields.io/badge/Salesforce%20Certified-6x-00A1E0?style=for-the-badge&labelColor=0A1630&logo=salesforce&logoColor=white" alt="Salesforce Certified"/></a>
+<a href="#certifications"><img src="https://img.shields.io/badge/Testing%20Certified-Tosca%20%C2%B7%20qTest%20%C2%B7%20Copado-9B8CFF?style=for-the-badge&labelColor=0A1630" alt="Testing Certified"/></a>
+<img src="https://img.shields.io/badge/UT%20Dallas-MS%20ITM%202026-E87500?style=for-the-badge&labelColor=0A1630" alt="UT Dallas"/>
+<img src="https://img.shields.io/badge/Dallas%2C%20TX-Open%20to%20Salesforce%20BA%20and%20PO%20roles-2ED3B7?style=for-the-badge&labelColor=0A1630" alt="Dallas"/>
 </p>
 
 > **Most CRM projects fail long before go live**, in the gap between what the business means and what gets built. I have spent seven years closing that gap.
