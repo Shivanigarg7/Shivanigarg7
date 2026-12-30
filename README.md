@@ -2,7 +2,8 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Shivani%20Garg-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivaniqa/)
 [![Trailhead](https://img.shields.io/badge/Trailhead-sgarg98-00A1E0?logo=salesforce&logoColor=white)](https://www.salesforce.com/trailblazer/sgarg98)
-![Salesforce Certified x6](https://img.shields.io/badge/Salesforce%20Certified-6%20certifications-00A1E0?logo=salesforce&logoColor=white)
+[![Salesforce Certified x6](https://img.shields.io/badge/Salesforce%20Certified-6%20certifications-00A1E0?logo=salesforce&logoColor=white)](#certifications)
+[![Tricentis and Copado Certified](https://img.shields.io/badge/Testing%20Certified-Tosca%20%C2%B7%20qTest%20%C2%B7%20Copado-5A2D82)](#certifications)
 ![UT Dallas MS ITM 2026](https://img.shields.io/badge/UT%20Dallas-MS%20ITM%202026-E87500)
 ![Open to Salesforce BA and PO roles](https://img.shields.io/badge/Open%20to-Salesforce%20BA%20%26%20Product%20Owner%20roles-2EA44F)
 
@@ -15,9 +16,27 @@
 - **7 years** across Salesforce Sales Cloud, Service Cloud, Experience Cloud, Marketing Cloud and NPSP
 - **Clients:** Marriott, Humana, Adtalem Global Education, Enrollment Rx, Texas Department of Transportation
 - **Domains:** hospitality, healthcare, higher education, financial services, public sector, nonprofit
+- **Certified:** 6 Salesforce certifications, plus Tricentis Tosca, Tricentis qTest and Copado Robotic Testing ([see all](#certifications))
 - **Now:** MS from UT Dallas (May 2026), volunteering as a Salesforce consultant for DFW\*ATW
 
 *Each chapter below opens with one line. Click a chapter to read the full story.*
+
+## Certifications
+
+| Area | Certification |
+|---|---|
+| Salesforce | Salesforce Certified Administrator |
+| Salesforce | Salesforce Certified Sales Cloud Consultant |
+| Salesforce | Salesforce Certified Service Cloud Consultant |
+| Salesforce | Salesforce Certified Platform Developer I |
+| Salesforce | Salesforce Certified Agentforce Specialist |
+| Salesforce | Salesforce Certified Associate |
+| Test automation | Tricentis Tosca Automation Specialist Level 1 |
+| Test management | Tricentis qTest Specialist Level 1 |
+| Test automation | Copado Robotic Testing |
+| Leadership | CRM CoE Leadership Framework, CRM CoE Alliance |
+
+Salesforce credentials can be checked on my [Trailhead profile](https://www.salesforce.com/trailblazer/sgarg98).
 
 ---
 
