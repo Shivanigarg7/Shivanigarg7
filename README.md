@@ -110,6 +110,8 @@ Salesforce credentials can be checked on my [Trailhead profile](https://www.sale
 ## ✈️ Chapter 6: The leap
 ![Higher education](https://img.shields.io/badge/Higher%20education-3B82F6?style=flat-square) ![Security](https://img.shields.io/badge/Security-EF4444?style=flat-square)
 
+<img src="utd-graduation.jpg" alt="Shivani at her UT Dallas graduation" width="200" align="right"/>
+
 **Dallas, August 2024. MS in Information Technology and Management, UT Dallas (GPA 3.7, May 2026).** I left a lead role to learn how products are designed, not only delivered.
 
 <details>
@@ -148,7 +150,7 @@ If your CRM has to earn its users' trust, let's talk.
 ## Featured work
 | Project | What it shows |
 |---|---|
-| Prompt Fuzzing Framework | Team built LLM safety tester; I built the triage UI and docs |
+| [Prompt Fuzzing Framework](https://github.com/Shivanigarg7/Prompt-Fuzzing-Triage-UI) | Team built LLM safety tester; I built the triage UI and docs |
 | Nonprofit Salesforce Rebuild | NPSP data model, migration plan, training kit |
 | M365 Onboarding Automation | Power Automate flow design, approvals, error handling |
 | Loyalty Lifecycle Signals | Product discovery to MVP, user stories, success metrics |
